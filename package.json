@@ -12,8 +12,8 @@
     "test": "npm run validate"
   },
   "devDependencies": {
-    "@kjanat/actionlint": "1.17.0",
-    "renovate": "44.198.2"
+    "@kjanat/actionlint": "1.17.1",
+    "renovate": "44.264.1"
   },
-  "packageManager": "pnpm@12.16.1"
+  "packageManager": "pnpm@12.23.0"
 }
