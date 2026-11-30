@@ -12,7 +12,7 @@
   "osvVulnerabilityAlerts": true,
   "timezone": "America/Toronto",
   "constraints": {
-    "ghActionsLock": "v0.4.1"
+    "ghActionsLock": "v0.5.1"
   },
   "packageRules": [
     {
