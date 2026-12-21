@@ -15,5 +15,5 @@
     "@kjanat/actionlint": "1.17.1",
     "renovate": "44.264.1"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.30.1"
 }
